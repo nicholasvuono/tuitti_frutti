@@ -1,0 +1,10 @@
+[workspace]
+authors = ["Nicholas Vuono <nicholas.vuono@gmail.com>"]
+channels = ['conda-forge']
+name = "tuitti-frutti"
+platforms = ['osx-arm64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
